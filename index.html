@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Gracia Meilanie</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1 class="logo">Gracia Meilanie</h1>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <!-- letakkan foto profil di folder img dengan nama ciaa.jpg (atau ganti src sesuai file kamu) -->
+    <img src="img/ciaa.jpg" alt="Foto Profil Gracia" class="profile-pic">
+    <h2>Halo! Aku <span>Gracia Meilanie Sinaga</span></h2>
+    <p>Mahasiswa | Ilmu Komputer yang siap berkarya ✨</p>
+  </header>
+
+  <main class="container">
+    <!-- ABOUT -->
+    <section id="about">
+      <h2><i class="fa-solid fa-user"></i> Tentang Saya</h2>
+      <p>
+        Halo! Perkenalkan saya <b>Gracia Meilanie Sinaga</b>, mahasiswa jurusan Matematika (Ilmu Komputer) di
+        Universitas Negeri Medan.
+        Saya senang belajar hal-hal baru dan mencoba tantangan kreatif.Tugas portofolio ini adalah tempat saya
+        membagikan hasil karya,ide dan proses belajar saya.
+        Dengan nya tugas ini saya jadi sedikit aja tau cara membuatnya padahal dulu saya ga tau cara membua web seperti
+        ini doang.
+    </section>
+
+    <!-- SKILLS / CARDS -->
+    <section id="skills">
+      <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Keterampilan & Sertifikat</h2>
+
+      <div class="card-list">
+        <div class="card" onclick="showSlide('word')">
+          <i class="fa-solid fa-file-word"></i>
+          <span>📄 Microsoft Word (Makalah)</span>
+        </div>
+
+        <div class="card" onclick="showSlide('ppt')">
+          <i class="fa-solid fa-file-powerpoint"></i>
+          <span>📊 PowerPoint (Presentasi)</span>
+        </div>
+
+        <div class="card" onclick="showSlide('canva')">
+          <i class="fa-solid fa-pen-nib"></i>
+          <span>🎨 Canva / Poster</span>
+        </div>
+
+        <div class="card" onclick="showSlide('cert')">
+          <i class="fa-solid fa-certificate"></i>
+          <span>🏆 Sertifikat (OSIS)</span>
+        </div>
+      </div>
+
+      <!-- SLIDE OVERLAY (hanya satu slide ditampilkan tiap klik) -->
+      <div class="slide-container" id="slideContainer" aria-hidden="true">
+        <!-- WORD -->
+        <div class="slide" id="slideWord" role="dialog" aria-modal="true">
+          <h3>Microsoft Word — Makalah</h3>
+          <div class="gallery">
+            <img src="img/contoh word (Makalah).jpg" class="carousel" alt="Makalah - halaman 1">
+          </div>
+          <button class="btn-close" onclick="closeSlide()">Tutup</button>
+        </div>
+
+        <!-- POWERPOINT -->
+        <div class="slide" id="slidePpt" role="dialog" aria-modal="true">
+          <h3>PowerPoint — Presentasi</h3>
+          <div class="gallery">
+            <img src="img/Contoh Poweroint (ppt).jpg" class="carousel" alt="PowerPoint - slide preview">
+          </div>
+          <button class="btn-close" onclick="closeSlide()">Tutup</button>
+        </div>
+
+        <!-- CANVA (2 gambar poster) -->
+        <div class="slide" id="slideCanva" role="dialog" aria-modal="true">
+          <h3>Canva / Poster</h3>
+          <div class="gallery">
+            <img src="img/poster 1.jpg" class="carousel" alt="Poster 1">
+            <img src="img/poster 2.jpg" class="carousel" alt="Poster 2">
+          </div>
+          <button class="btn-close" onclick="closeSlide()">Tutup</button>
+        </div>
+
+        <!-- SERTIFIKAT -->
+        <div class="slide" id="slideCert" role="dialog" aria-modal="true">
+          <h3>Sertifikat — OSIS</h3>
+          <div class="gallery">
+            <img src="img/sertifikat osis.jpg" class="carousel" alt="Sertifikat OSIS">
+          </div>
+          <button class="btn-close" onclick="closeSlide()">Tutup</button>
+        </div>
+
+      </div><!-- end slide-container -->
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2><i class="fa-solid fa-folder-open"></i> Proyek & Tugas Kuliah</h2>
+      <ul class="project-list">
+        <li><strong>Tugas Website Sederhana</strong> - Pemrograman Dasar</li>
+        <li><strong>Poster Kreatif</strong> - Mata Kuliah Desain</li>
+        <li><strong>Laporan Praktikum</strong> - Semester 1</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2><i class="fa-solid fa-paper-plane"></i> Kontak</h2>
+      <p>
+        <i class="fa-solid fa-envelope"></i> graciiameilanie@gmail.com<br>
+        <i class="fa-brands fa-instagram"></i> @graciiaee / @ciciaely<br>
+        <i class="fa-brands fa-whatsapp"></i> 081263680912
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Portofolio | Gracia Meilanie
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
